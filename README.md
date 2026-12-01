@@ -26,8 +26,9 @@ independent alternative:
 
 ## Quick start
 
-Requires **Node 24+** and nothing else. No database server, Docker or
-compiler toolchain is needed.
+Requires **Node 24.15+** and **npm 12** (`npm install -g npm@12`; Node does not
+bundle it yet, and an older npm stops with `EBADDEVENGINES`). No database
+server, Docker or compiler toolchain is needed.
 
 ```sh
 git clone https://github.com/coletebou/open-mass-times.git

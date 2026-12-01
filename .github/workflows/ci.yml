@@ -24,6 +24,8 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+      # No Node release bundles npm 12 yet, so install the version package.json pins.
+      - run: npm install -g "$(node -p "require('./package.json').packageManager")"
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
