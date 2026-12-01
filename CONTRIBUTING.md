@@ -40,7 +40,8 @@ data at any time, with a public issue, or privately through the repository's
 ```sh
 git clone https://github.com/coletebou/open-mass-times.git
 cd open-mass-times
-npm ci                   # Node 24+ (see .nvmrc)
+npm install -g npm@12    # once: the repo pins npm 12, which Node does not bundle yet
+npm ci                   # Node 24.15+ (see .nvmrc)
 npm run db:seed:sample
 npm run dev              # http://localhost:5173
 ```
