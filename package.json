@@ -33,13 +33,13 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/leaflet": "^1.9.22",
-    "@types/node": "^24.19.2",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^24.19.4",
     "concurrently": "^10.0.7",
     "oxlint": "1.95.0",
     "tsrs": "7.1.0-beta.tsrs5",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8",
+    "vite": "^8.4.0",
     "vitest": "^5.1.2"
   }
 }
