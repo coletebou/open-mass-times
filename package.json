@@ -36,7 +36,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.2.0",
-    "hono": "^4.13.23",
+    "hono": "^5.0.6",
     "leaflet": "^1.9.4",
     "zod": "^4.6.7"
   },
